@@ -25,12 +25,12 @@
     "secrets:scan": "gitleaks detect --no-banner --redact --source ."
   },
   "devDependencies": {
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "@vitest/coverage-v8": "5.1.2",
     "jsdom": "^29.1.1",
     "lefthook": "^2.3.3",
     "typescript": "^6.0.3",
-    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.2000",
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.4001",
     "vite-plus": "1.11.1",
     "vitest": "5.1.2"
   },
